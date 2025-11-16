@@ -1,0 +1,34 @@
+{
+  "query": [
+    {
+      "code": "Hinta-alue",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "9"
+        ]
+      }
+    },
+    {
+      "code": "Hakkuutapa",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "8021"
+        ]
+      }
+    },
+    {
+      "code": "Puutavaralaji",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "N2"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "px"
+  }
+}
