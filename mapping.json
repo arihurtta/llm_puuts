@@ -1,0 +1,38 @@
+{
+  "MPKH": {
+    "description": "Hinta-alue (Region)",
+    "mapping": {
+      "9": "KOKO MAA",
+      "1": "Etelä-Suomi",
+      "3": "Keski-Suomi",
+      "4": "Savo-Karjala",
+      "5": "Kymi-Savo",
+      "6": "Etelä-Pohjanmaa",
+      "71": "Pohjois-Pohjanmaa",
+      "72": "Kainuu-Koillismaa",
+      "8": "Lappi"
+    }
+  },
+  "HAKT": {
+    "description": "Hakkuutapa (Harvest Type)",
+    "mapping": {
+      "0": "Pystykauppa",
+      "8021": ".Uudistushakkuu",
+      "8023": ".Harvennushakkuu",
+      "8022": ".Ensiharvennus"
+    }
+  },
+  "PTL": {
+    "description": "Puutavaralaji (Timber Type)",
+    "mapping": {
+      "N1": "Mäntytukki",
+      "N2": "Kuusitukki",
+      "N3": "Koivutukki",
+      "N4": "Mäntykuitupuu",
+      "N5": "Kuusikuitupuu",
+      "N6": "Koivukuitupuu",
+      "N7": "Mäntypikkutukki",
+      "N8": "Kuusipikkutukki"
+    }
+  }
+}

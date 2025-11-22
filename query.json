@@ -1,7 +1,7 @@
 {
   "query": [
     {
-      "code": "Hinta-alue",
+      "code": "MPKH",
       "selection": {
         "filter": "item",
         "values": [
@@ -10,16 +10,16 @@
       }
     },
     {
-      "code": "Hakkuutapa",
+      "code": "HAKT",
       "selection": {
         "filter": "item",
         "values": [
-          "8021"
+          "0"
         ]
       }
     },
     {
-      "code": "Puutavaralaji",
+      "code": "PTL",
       "selection": {
         "filter": "item",
         "values": [
@@ -29,6 +29,6 @@
     }
   ],
   "response": {
-    "format": "px"
+    "format": "json"
   }
 }
