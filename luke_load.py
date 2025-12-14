@@ -102,6 +102,7 @@ with open(jsonl_path, "w", encoding="utf-8") as f:
 
 print(f"\nSaved JSONL to: {jsonl_path}")
 
-print("\n=== DataFrame head ===")
+print("\n=== DataFrame head and tail===")
 print(df.head(20))
+print(df.tail(20))
 print("\nDone.")

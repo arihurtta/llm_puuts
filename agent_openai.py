@@ -47,8 +47,12 @@ def ask_gpt(prompt: str) -> str:
 # Build the final prompt for the model
 prompt = (
     "Analysoi kuusitukin hinnan kehitystä tulevaisuudessa suomeksi. "
-    "Vastaa vain selkeästi: nouseeko vai laskeeko hinta, ja anna mahdollisuuksien mukaan "
-    "arvio euromääräisestä muutoksesta.\n\n"
+    "Minkälainen edellinen hintakehitys on ollut. Mitä löydät datasta"
+    "Onko datassa syklisyyttä. Onko joku aika vuodesta milloin hinta on korkein"
+    "Mikä on paras hinta tähän mennessä? Mikä on vuotuinen korkein hinta ja millä viikolla se on?"
+    "Mikä on viimeisin hinta ja mikä on sen ilmoitusviiko? Mitä arvioit seuraavan viikon hinnaksi?"
+    "Tee hintaennuste myös seuraavalle neljälle viikolle"
+    "Arvioi ennusteen luotettavuutta ja siihen vaikuttavia tekijöitä\n\n"
     f"{dataset_text}"
 )
 

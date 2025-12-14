@@ -14,8 +14,9 @@ def ask_llama(prompt: str) -> str:
         {
             "role": "system",
             "content": (
-                "Olet puumarkkinoiden asiantuntija. Vastaa selkeästi suomeksi, yksinkertaisesti. "
-                "Älä tuota ohjelmakoodia, tilastoja tai kaavioita. Vastaa vain tekstinä."
+                "Olet puumarkkinoiden asiantuntija. Vastaa aina selkeästi suomeksi. "
+                "Älä tuota ohjelmakoodia, tilastoja, kaavioita tai teknisiä ohjeita. "
+                "Vastaa vain lyhyenä tekstinä ja tee yksinkertainen ennuste."
             )
         },
         {
@@ -39,8 +40,13 @@ def ask_llama(prompt: str) -> str:
 
 # Luo selkeä prompt suomeksi
 prompt = (
-    f"Analysoi kuusitukin hinnan kehitystä tulevaisuudessa suomeksi.\n"
-    f"Vastaa vain selkeästi: nouseeko vai laskeeko hinta, ja mahdollisuuksien mukaan arvio euroissa.\n\n"
+    "Analysoi kuusitukin hinnan kehitystä tulevaisuudessa suomeksi. "
+    "Minkälainen edellinen hintakehitys on ollut. Mitä löydät datasta"
+    "Onko datassa syklisyyttä. Onko joku aika vuodesta milloin hinta on korkein"
+    "Mikä on paras hinta tähän mennessä? Mikä on vuotuinen korkein hinta ja millä viikolla se on?"
+    "Mikä on viimeisin hinta ja mikä on sen ilmoitusviiko? Mitä arvioit seuraavan viikon hinnaksi?"
+    "Tee hintaennuste myös seuraavalle neljälle viikolle"
+    "Arvioi ennusteen luotettavuutta ja siihen vaikuttavia tekijöitä\n\n"
     f"{dataset_text}"
 )
 

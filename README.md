@@ -37,4 +37,8 @@ asennetut Ollama-mallit näet komennolla\
 https://platform.openai.com/settings/organization/usage
 
 enriched_output.jsonl -> **agent_openai.py**\
-Maksullien OpenAI palvelu tuottaa selkokielisen tuloksen. Open AI käyttö edellyttää että tilaus on tehty ja on ostettu palvelua. Koodiin pitää asettaa `platform.openai.com`sivustolla tehty `OPENAI_API_KEY`.
+
+Maksullien OpenAI palvelu tuottaa selkokielisen tuloksen. Open AI käyttö edellyttää että tilaus on tehty ja on ostettu palvelua. Koodiin pitää asettaa `platform.openai.com`sivustolla tehty `OPENAI_API_KEY`.\
+
+Open AI esimerkkianalyysi:\
+Kuusitukin hinta on viime vuosina kehittynyt melko selkeän syklisesti: vuoden alussa ja keväällä hinnat nousevat, kun taas loppukesällä ja syksyllä on havaittavissa laskua. Korkeimmillaan hinta on yleensä ollut alkukesästä (touko–heinäkuu). Vuosittainen maksimi saavutettiin vuoden 2024 viikolla 27, jolloin hinta oli 83,45 €/m³, ja vuoden 2025 osalta korkeimmillaan viikolla 21, jolloin hinta oli 85,38 €/m³.
